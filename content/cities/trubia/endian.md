@@ -1,5 +1,5 @@
 ---
 title: "Endian"
 url: /trubia/endian/
-shop: general
+shop: tienda de variedades
 ---
